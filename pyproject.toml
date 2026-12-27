@@ -1,0 +1,8 @@
+[project]
+name = "location-fixer"
+version = "1.0.0"
+description = "Утилита проверки и исправления геолокации Windows 10 (PySide6)"
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6",
+]
